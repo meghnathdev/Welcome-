@@ -1,0 +1,14 @@
+index.html
+<section class="reveal">
+  <h2 class="title">FIND ME</h2>
+
+  <div class="map">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3661.271214893913!2d88.71917007510426!3d23.41456797890099!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjPCsDI0JzUyLjQiTiA4OMKwNDMnMTguMyJF!5e0!3m2!1sen!2sin!4v1767944526023!5m2!1sen!2sin" loading="lazy"></iframe>
+  </div>
+
+  <div class="contact">
+    <p>📞 <a href="tel:7407742881">7407742881</a></p>
+    <p>💬 <a href="https://wa.me/7407742881" target="_blank">WhatsApp</a></p>
+    <p>📸 <a href="https://www.instagram.com/mrstrange1257" target="_blank">Instagram</a></p>
+  </div>
+</section>
